@@ -42,12 +42,12 @@ onBeforeUnmount(() => player.destroy());
       <PlaylistPanel :episodes="playlist" :active-idx="activeIdx" @select="select" />
     </div>
 
-    <div class="note">
+    <!-- <div class="note">
       <b>What this demonstrates:</b> Vue 3 (Composition API + <code>&lt;script setup&gt;</code>) driving an
       HLS.js adaptive-streaming player. Real ABR with manual quality override, live buffer / bitrate /
       dropped-frame telemetry, and a single component tree that re-flows for desktop, mobile, and a 10-foot
       TV layout. Toggle Desktop / TV to see the same player adapt its controls and navigation model.
-    </div>
+    </div> -->
   </div>
 </template>
 
